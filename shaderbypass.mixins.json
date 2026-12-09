@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.shaderbypass.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ShaderLoaderMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

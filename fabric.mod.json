@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "shaderbypass",
+  "version": "${version}",
+  "name": "Core Shader Bypass",
+  "description": "Forces vanilla core/gui and core/rendertype_text shaders even when a server resource pack overrides them (fixes ANGLE/GLES link errors).",
+  "environment": "client",
+  "mixins": ["shaderbypass.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.11", "java": ">=21" }
+}
